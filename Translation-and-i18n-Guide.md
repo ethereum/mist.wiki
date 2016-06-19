@@ -2,7 +2,7 @@
 
 To translate mist wallet to a new language, say `foo`, make sure you modify the following files:
 
-1. Make sure you can find your language code in [this list](https://github.com/TAPevents/tap-i18n/blob/master/lib/plugin/etc/language_names.js).
+1. Make sure you can find your language code `foo` in [this list](https://github.com/TAPevents/tap-i18n/blob/master/lib/plugin/etc/language_names.js).
 1. Translate `app.foo.i18n.json` and `mist.foo.i18n.json` in [interface/i18n directory in mist project](https://github.com/ethereum/mist/tree/master/interface/i18n)
 1. Add language code `foo` in [interface/project-tap.i18n](https://github.com/ethereum/mist/blob/master/interface/project-tap.i18n)
 1. Translate `app.foo.i18n.json` and `wallet.foo.i18n.json` in [app/i18n in meteor-dapp-wallet project](https://github.com/ethereum/meteor-dapp-wallet/tree/master/app/i18n)
