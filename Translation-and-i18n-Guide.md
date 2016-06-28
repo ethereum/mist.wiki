@@ -14,3 +14,25 @@ To translate mist wallet to a new language, say `foo`, make sure you modify the 
   - `meteor-dapp-wallet/app/public/i18n/tap-i18n.json`
   - `meteor-dapp-wallet/app/public/i18n/foo.json`
 1. Make sure you send Pull Requests for both `mist` and `meteor-dapp-wallet` projects.
+1. Add the language to the list below when your PR is merged
+
+---
+
+**Currently supported languages:**
+
+| language    | RFC4646 code |
+|-------------|--------------|
+| Albanian    | sq 
+| Chinese     | zh
+| Chinese (Taiwan) | zh-TW
+| Dutch       | nl	
+| English     | en
+| Farsi	      | fa
+| French      | fr	
+| German      | de
+| Italian     | it
+| Japanese    | ja
+| Korean      | ko
+| Norwegian   | nb
+| Portuguese  | pt
+| Spanish     | es
