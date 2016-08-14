@@ -54,6 +54,7 @@ If an owner request a withdrawal over the daily spend limit or executes another 
 - scan the blockchain for `ConfirmationNeeded` events associated with the request
 - parse the operation hash associated with the request
 - call the contract's `confirm` function from an owner account, referencing the request's operation hash
+
 ----
 Here is a simple example that will get you the just the transaction hashes of transactions that contain events "ConfirmationNeeded" events from multisignature wallet contract transactions.  The first step creates a filter; the second step uses 'watch' to scan the blockchain with that filter.
 
@@ -74,7 +75,9 @@ In a single step, here is an example that will scan the blockchain and return th
         tx_r = eth.getTransactionReceipt(tx);
         console.log(tx_r.logs[1].data.substring(0,66));
     });
-    
+
+Using the operation hash from above, one of other multisig addresses can now confirm the transaction request:
+
     ohash = "0xc8df8e62cfc44eb4cd6db0d28026eddfb8f1920027a9549145b42362d9c9282f"
     addSender = "0x6c6212c1eea2f2b7d38b1062e408a73e35cc14b9"
     myInstance.confirm(ohash, { from:addSender, gas: 200000 } )
