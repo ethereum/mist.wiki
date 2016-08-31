@@ -91,6 +91,45 @@ at block: 0 (Thu, 01 Jan 1970 08:00:00 CST)
 > 
 ```
 
+### Show node info
+
+Example:
+
+```shell
+$ swarm info 00
+swarm node information
+ROOTDIR: /Users/ram/bzz
+DATADIR: /Users/ram/bzz/322/data/00
+LOGFILE: /Users/ram/bzz/322/log/00.log
+HTTPAPI: http://localhost:32200
+ETHPORT: 30300
+RPCPORT: 30200
+ACCOUNT: 0xae3493df5f735a26c10c6013a384de44048dc8af
+CHEQUEB: 0x0000000000000000000000000000000000000000
+ROOTDIR: /Users/ram/bzz
+DATADIR: /Users/ram/bzz/322/data/00
+LOGFILE: /Users/ram/bzz/322/log/00.log
+```
+
+## File manager for Swarm data
+
+You'll find an example [File Manager](https://github.com/ethereum/go-ethereum/tree/swarm/swarm/examples/filemanager) application in `$GETH_DIR/swarm/examples/filemanager`. Once your Swarm node is up and running you can use this application to actually put data into your Swarm node. 
+
+First let's install Node.js server
+
+```shell
+$ npm i -g http-server
+```
+
+Now let's start a new HTTP server and point it at the `examples` folder:
+
+```shell
+$ http-server $GETH_DIR/swarm/examples-p 8500
+```
+
+Now load `http://localhost:8500` **in Firefox** and click on `bzzhandler.html` (see [src](https://github.com/ethereum/go-ethereum/blob/swarm/swarm/examples/bzzhandler.html)). It will ask you if you wish to register the schemes (bzz:, etc). Select Yes to all questions. Now navigate to `filemanager/` and you should see the file manager show up.
+
+**Work-in-progress: I haven't gotten this working yet. The file manager UI displays but it it unable to connection to http://localhost:8500/bzz:/ so no data shows up.**
 
 
 ## Resources
