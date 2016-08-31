@@ -1,11 +1,13 @@
-## Simple way to run an isolated testnode or local cluster
+# Simple way to run an isolated Swarm testnode or local cluster
+
+## Installation and setup
 
 Make sure you have `GOPATH` variable set. For example, on my system it is set to `~/dev/go/GOPATH`.
 
 First checkout the swarm branch of the main go-ethereum repo and compile. 
 
 ```shell
-// in folder: $GOPATH/src/github.com/ethereum
+# in folder: $GOPATH/src/github.com/ethereum
 $ git clone https://github.com/ethereum/go-ethereum.git
 $ cd go-ethereum
 $ git checkout swarm 
@@ -29,7 +31,9 @@ export SWARM_NETWORK_ID=322
 Make sure you are happy with them, otherwise change them, in which case best to put these lines in your `~/.profile`.
 
 The cluster is controlled by the `swarm` command in `$GETH_DIR/swarm/cmd/swarm/swarm`. 
-make sure this is in your PATH (e.g., `sudo ln -sf $GETH_DIR/swarm/cmd/swarm/swarm /usr/local/bin/swarm`)
+make sure this is in your PATH (e.g., `export PATH=$PATH:$GETH_DIR/swarm/cmd/swarm`).
+
+## Starting a node
 
 To bootstrap a local swarm node: 
 
@@ -37,8 +41,30 @@ To bootstrap a local swarm node:
 swarm init 1
 ```
 
-putting 20 instead of 1 brings up a local cluster of 20 nodes and connect them appropriately.
-`swarm init` will wipe all databases.
+If you see an error as follows...
+
+```shell
+Fatal: Failed to start the JavaScript console: /Users/ram/bzz/322/connect.js: invalid enode: invalid IP address
+    at web3.js:3119:20
+    at web3.js:6023:15
+    at web3.js:4995:36
+    at /Users/ram/bzz/322/connect.js:1:1
+```
+
+...then edit `$GETH_DIR/swarm/cmd/swarm/swarm` and change lines 15 to 18 to look like:
+
+```bash
+if [ "$IP_ADDR" = "" ]; then
+  export IP_ADDR=`curl ipecho.net/plain 2>/dev/null`
+  # export IP_ADDR=
+fi
+```
+
+Of course I recommend you run `curl ipecho.net/plain 2>/dev/null` in your shell just to make sure your IP address can actually be resolved.
+
+Putting 20 instead of 1 (i.e. `swarm init 20` brings up a local cluster of 20 nodes and connect them appropriately. Note that `swarm init` will wipe all databases.
+
+## Stopping/restarting nodes
 
 To stop and restart nodes:
 
@@ -49,11 +75,27 @@ swarm restart all
 swarm restart 00
 ```
 
+## Attaching to a node
+
+Once a node is running attach using `swarm attach 00`:
+
+```shell
+$ swarm attach 00
+attaching console to instance 00
+Welcome to the Geth JavaScript console!
+
+instance: Geth/v1.5.0-unstable-4dc45770/darwin/go1.7/00
+coinbase: 0x4bfcd7dce8077b5387511de0414b0711b18e160a
+at block: 0 (Thu, 01 Jan 1970 08:00:00 CST)
+ datadir: /Users/ram/bzz/322/data/00
+ modules: admin:1.0 bzz:1.0 chequebook:1.0 debug:1.0 ens:1.0 eth:1.0 miner:1.0 net:1.0 personal:1.0 rpc:1.0 txpool:1.0 web3:1.0
+
+> 
+```
+
 
 
 ## Resources
-
-
 
 
 * [swarm public site via gateway](http://swarm-gateways.net/bzz:/swarm/) links to papers, talks, slides, resources
