@@ -5,10 +5,12 @@ Make sure you have `GOPATH` variable set. For example, on my system it is set to
 First checkout the swarm branch of the main go-ethereum repo and compile. 
 
 ```shell
-$GOPATH/src/github.com/ethereum$ git clone https://github.com/ethereum/go-ethereum.git
-$GOPATH/src/github.com/ethereum$ cd go-ethereum
-$GOPATH/src/github.com/ethereum/go-ethereum$ git checkout swarm 
-$GOPATH/src/github.com/ethereum/go-ethereum$ godep go build -v ./cmd/geth
+// in folder: $GOPATH/src/github.com/ethereum
+$ git clone https://github.com/ethereum/go-ethereum.git
+$ cd go-ethereum
+$ git checkout swarm 
+$ godep go build -v ./cmd/geth
+$ make geth
 ```
 
 The environment variables below are relevant and set to the following defaults:
