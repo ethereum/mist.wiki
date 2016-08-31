@@ -10,7 +10,6 @@ $ git clone https://github.com/ethereum/go-ethereum.git
 $ cd go-ethereum
 $ git checkout swarm 
 $ godep go build -v ./cmd/geth
-$ make geth
 ```
 
 The environment variables below are relevant and set to the following defaults:
