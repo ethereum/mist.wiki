@@ -1,6 +1,6 @@
-# Simple way to run an isolated Swarm testnode or local cluster
+## Running an isolated Swarm node for testing
 
-## Installation and setup
+### Installation and setup
 
 Make sure you have `GOPATH` variable set. For example, on my system it is set to `~/dev/go/GOPATH`.
 
@@ -33,7 +33,7 @@ Make sure you are happy with them, otherwise change them, in which case best to 
 The cluster is controlled by the `swarm` command in `$GETH_DIR/swarm/cmd/swarm/swarm`. 
 make sure this is in your PATH (e.g., `export PATH=$PATH:$GETH_DIR/swarm/cmd/swarm`).
 
-## Starting a node
+### Starting a node
 
 To bootstrap a local swarm node: 
 
@@ -64,8 +64,6 @@ Of course I recommend you run `curl ipecho.net/plain 2>/dev/null` in your shell 
 
 Putting 20 instead of 1 (i.e. `swarm init 20` brings up a local cluster of 20 nodes and connect them appropriately. Note that `swarm init` will wipe all databases.
 
-## Stopping/restarting nodes
-
 To stop and restart nodes:
 
 ```
@@ -75,7 +73,7 @@ swarm restart all
 swarm restart 00
 ```
 
-## Attaching to a node
+### Attaching to a node
 
 Once a node is running attach using `swarm attach 00`:
 
