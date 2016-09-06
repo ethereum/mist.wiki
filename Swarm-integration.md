@@ -2,7 +2,12 @@
 
 ### Installation and setup
 
-Make sure you have `GOPATH` variable set. For example, on my system it is set to `~/dev/go/GOPATH`.
+Make sure you have `GOPATH` variable set. For example, on my system it is set to `~/dev/go/GOPATH`. Also ensure you have the latest Go version. On my system I get:
+
+```shell
+$ go version
+go version go1.7 darwin/amd64
+``` 
 
 First checkout the swarm branch of the main go-ethereum repo as a subfolder of `$GOPATH/src/github.com/ethereum` and compile:
 
