@@ -4,7 +4,7 @@
 
 Make sure you have `GOPATH` variable set. For example, on my system it is set to `~/dev/go/GOPATH`.
 
-First checkout the swarm branch of the main go-ethereum repo and compile. 
+First checkout the swarm branch into `$GOPATH/src/github.com/ethereum` of the main go-ethereum repo and compile. 
 
 ```shell
 # in folder: $GOPATH/src/github.com/ethereum
