@@ -157,7 +157,8 @@ http://localhost:32200/bzz:/263d622a546065072a2467e3f6716e95c0f82daa3c4d9f10aacb
 
 You will probably see an styled error in the page stating that *"This Browser does not support Ethereum apps."*. But at least `index.html` and other assets (CSS, icons, etc) loaded ok. 
 
-You've got it working!
+Now launch Mist and again put in the above URL. You should see a working app [like the screenshot](https://github.com/ethereum/stake-voice/blob/master/screenshot.png).
+
 
 ## File manager for Swarm data
 
