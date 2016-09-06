@@ -2,7 +2,7 @@
 
 ### Installation and setup
 
-Make sure you have `GOPATH` variable set. For example, on my system it is set to `~/dev/go/GOPATH`. Also ensure you have the latest Go version. On my system I get:
+Make sure you have `GOPATH` variable set. For example, on my system it is set to `~/dev/go/GOPATH`. Also ensure you [install the latest Go version](https://golang.org/dl/). On my system I get:
 
 ```shell
 $ go version
