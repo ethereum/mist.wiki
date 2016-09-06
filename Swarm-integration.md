@@ -34,7 +34,15 @@ export SWARM_NETWORK_ID=322
 * `SWARM_DIR` is the root directory for all swarm related stuff, logs, configs, as well as geth datadirs, make sure this dir is on a device with sufficient disk space
 * `SWARM_NETWORK_ID`: this is by default the network id of the swarm testnet. If you run your own swarm, you need to change it, choose a number that is not likely chosen by others to avoid others joining you.
 
-Make sure you are happy with them, otherwise change them, in which case best to put these lines in your `~/.profile`.
+Make sure you are happy with them, otherwise change them, in which case best to put these lines in your `~/.profile`. In mine I have:
+
+```
+export GETH_DIR=$GOPATH/src/github.com/ethereum/go-ethereum
+export GETH=$GETH_DIR/geth
+export SWARM_DIR=~/bzz
+export SWARM_NETWORK_ID=322
+export PATH=$PATH:$GETH_DIR/swarm/cmd/swarm
+```
 
 The cluster is controlled by the `swarm` command in `$GETH_DIR/swarm/cmd/swarm/swarm`. 
 make sure this is in your PATH (e.g., `export PATH=$PATH:$GETH_DIR/swarm/cmd/swarm`).
