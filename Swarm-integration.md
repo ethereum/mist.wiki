@@ -111,7 +111,57 @@ DATADIR: /Users/ram/bzz/322/data/00
 LOGFILE: /Users/ram/bzz/322/log/00.log
 ```
 
+## Uploading data to Swarm
+
+Attach a console to the Swarm instance:
+
+```shell
+$ swarm attach 00
+
+attaching console to instance 00
+Welcome to the Geth JavaScript console!
+
+instance: Geth/v1.5.0-unstable/darwin/go1.7/00
+coinbase: 0xb4b5cc2c4a19661b3d0f0b58772b391f905882d3
+at block: 0 (Thu, 01 Jan 1970 08:00:00 CST)
+ datadir: /Users/ram/bzz/322/data/00
+ modules: admin:1.0 bzz:1.0 chequebook:1.0 debug:1.0 ens:1.0 eth:1.0 miner:1.0 net:1.0 personal:1.0 rpc:1.0 txpool:1.0 web3:1.0
+```
+
+Now download the [ethereum-stake-voice](https://github.com/ethereum/stake-voice/) Dapp into a folder *(Note: Don't git clone as we don't want to upload the .git folder to Swarm)*. Let's say we've downloaded it to `/opt/ethereum-stake-voice`. The contents will look like:
+
+```
+-rwxr-xr-x@ 1 ram  staff      62  7 Jul 18:15 .gitignore
+-rwxr-xr-x@ 1 ram  staff     269  7 Jul 18:15 README.md
+-rwxr-xr-x@ 1 ram  staff     450  7 Jul 18:15 contract.sol
+-rwxr-xr-x@ 1 ram  staff     911  7 Jul 18:15 icon.png
+-rwxr-xr-x@ 1 ram  staff    1890  7 Jul 18:15 index.html
+-rwxr-xr-x@ 1 ram  staff  220025  7 Jul 18:15 screenshot.png
+-rwxr-xr-x@ 1 ram  staff   12051  7 Jul 18:15 scripts.js
+-rwxr-xr-x@ 1 ram  staff      45  7 Jul 18:15 stake-voice.sublime-project
+-rwxr-xr-x@ 1 ram  staff    2877  7 Jul 18:15 style.css
+```
+
+In the Swarm console type:
+
+```js
+bzz.upload("/opt/ethereum-stake-voice", "index.html");
+"263d622a546065072a2467e3f6716e95c0f82daa3c4d9f10aacb7309bafb6417"
+```
+
+Note the hash returned - this uniquely identifies our uploaded folder in Swarm. In the Swarm node info output above we saw `HTTPAPI: http://localhost:32200`. Thus open a browser and type in the following to see the app:
+
+```
+http://localhost:32200/bzz:/263d622a546065072a2467e3f6716e95c0f82daa3c4d9f10aacb7309bafb6417
+```
+
+You will probably see an styled error in the page stating that *"This Browser does not support Ethereum apps."*. But at least `index.html` and other assets (CSS, icons, etc) loaded ok. 
+
+You've got it working!
+
 ## File manager for Swarm data
+
+**WIP**
 
 You'll find an example [File Manager](https://github.com/ethereum/go-ethereum/tree/swarm/swarm/examples/filemanager) application in `$GETH_DIR/swarm/examples/filemanager`. Once your Swarm node is up and running you can use this application to actually put data into your Swarm node. 
 
