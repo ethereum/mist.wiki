@@ -20,7 +20,13 @@ $ git checkout swarm
 $ godep go build -v ./cmd/geth
 ```
 
-The environment variables below are relevant and set to the following defaults:
+Set the environment variables by editing this file:
+
+```
+sudo vim ~/.profile
+```
+
+An set them to the values below:
 
 ```
 export GETH_DIR=$GOPATH/src/github.com/ethereum/go-ethereum
@@ -209,4 +215,3 @@ Now load `http://localhost:8500` **in Firefox** and click on `bzzhandler.html` (
 * [testnet on azure cluster: network monitor](http://stats.ens.domains/)
 * [swarm issues on github](https://github.com/ethereum/go-ethereum/issues?q=is%3Aopen+is%3Aissue+label%3Aswarm)
 * [detailed install](https://gist.github.com/zelig/ebe6b907d6483ef69d19)
-
