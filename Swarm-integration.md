@@ -66,7 +66,7 @@ if [ "$IP_ADDR" = "" ]; then
 fi
 ```
 
-Of course I recommend you run `curl ipecho.net/plain 2>/dev/null` in your shell just to make sure your IP address can actually be resolved.
+Of course I recommend you run `curl ipecho.net/plain 2>/dev/null` in your shell just to check that it actually returns a valid external IP address for you.
 
 Putting 20 instead of 1 (i.e. `swarm init 20` brings up a local cluster of 20 nodes and connect them appropriately. Note that `swarm init` will wipe all databases.
 
