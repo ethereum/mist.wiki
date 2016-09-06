@@ -7,6 +7,7 @@ Make sure you have `GOPATH` variable set. For example, on my system it is set to
 First checkout the swarm branch of the main go-ethereum repo as a subfolder of `$GOPATH/src/github.com/ethereum` and compile:
 
 ```shell
+$ mdkir -p $GOPATH/src/github.com/ethereum
 $ cd $GOPATH/src/github.com/ethereum
 $ git clone https://github.com/ethereum/go-ethereum.git
 $ cd go-ethereum
