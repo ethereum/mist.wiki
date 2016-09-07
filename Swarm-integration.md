@@ -12,7 +12,7 @@ go version go1.7 darwin/amd64
 First checkout the swarm branch of the main go-ethereum repo as a subfolder of `$GOPATH/src/github.com/ethereum` and compile:
 
 ```shell
-$ mdkir -p $GOPATH/src/github.com/ethereum
+$ mkdir -p $GOPATH/src/github.com/ethereum
 $ cd $GOPATH/src/github.com/ethereum
 $ git clone https://github.com/ethereum/go-ethereum.git
 $ cd go-ethereum
