@@ -26,6 +26,12 @@ Set the environment variables by editing this file:
 sudo vim ~/.profile
 ```
 
+Depending on which terminal you have, you might have to do it instead on:
+
+```
+sudo vim ~/.shrc
+```
+
 An set them to the values below:
 
 ```
@@ -33,6 +39,7 @@ export GETH_DIR=$GOPATH/src/github.com/ethereum/go-ethereum
 export GETH=$GETH_DIR/geth
 export SWARM_DIR=~/bzz
 export SWARM_NETWORK_ID=322
+export PATH=$PATH:$GETH_DIR/swarm/cmd/swarm
 ```
 
 * `GETH_DIR` points to your git working copy (given `GOPATH` its standardly under `$GOPATH/src/github.com/ethereum/go-ethereum`)
