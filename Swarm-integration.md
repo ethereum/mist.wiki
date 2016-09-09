@@ -204,7 +204,7 @@ $ npm i -g http-server
 Now let's start a new HTTP server and point it at the `examples` folder:
 
 ```shell
-$ http-server $GETH_DIR/swarm/examples-p 8500
+$ http-server $GETH_DIR/swarm/examples -p 8500
 ```
 
 Now load `http://localhost:8500` **in Firefox** and click on `bzzhandler.html` (see [src](https://github.com/ethereum/go-ethereum/blob/swarm/swarm/examples/bzzhandler.html)). It will ask you if you wish to register the schemes (bzz:, etc). Select Yes to all questions. Now navigate to `filemanager/` and you should see the file manager show up.
