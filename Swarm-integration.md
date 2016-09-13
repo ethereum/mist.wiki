@@ -95,22 +95,6 @@ fi
 
 Of course I recommend you run `curl ipecho.net/plain 2>/dev/null` in your shell just to check that it actually returns a valid external IP address for you.
 
-**Error: bzz data not found**
-
-If you see an error such as...
-
-```shell
-/Users/ram/dev/go/GOPATH/src/github.com/ethereum/go-ethereum/swarm/cmd/swarm/swarm: line 355: /Users/ram/bzz/322/static-nodes.json: No such file or directory
-ls: /Users/ram/bzz/322/data/*: No such file or directory
-```
-
-...then it means your data folders have not been setup properly. Run the following:
-
-```shell
-swarm cleanbzz 00
-swarm setup 00
-swarm init 1
-```
 
 ### Stop and restart all nodes
 
