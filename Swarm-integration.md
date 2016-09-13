@@ -195,26 +195,9 @@ Now launch Mist and again put in the above URL. You should see a working app [li
 
 ## File manager for Swarm data
 
-**WIP**
+There is an example File manager dapp for your swarm data. Once your Swarm node is up and running you can use this application to actually put data into your Swarm node.
 
-You'll find an example [File Manager](https://github.com/ethereum/go-ethereum/tree/swarm/swarm/examples/filemanager) application in `$GETH_DIR/swarm/examples/filemanager`. Once your Swarm node is up and running you can use this application to actually put data into your Swarm node. 
-
-First let's install Node.js server
-
-```shell
-$ npm i -g http-server
-```
-
-Now let's start a new HTTP server and point it at the `examples` folder:
-
-```shell
-$ http-server $GETH_DIR/swarm/examples -p 8500
-```
-
-Now load `http://localhost:8500` **in Firefox** and click on `bzzhandler.html` (see [src](https://github.com/ethereum/go-ethereum/blob/swarm/swarm/examples/bzzhandler.html)). It will ask you if you wish to register the schemes (bzz:, etc). Select Yes to all questions. Now navigate to `filemanager/` and you should see the file manager show up.
-
-**Work-in-progress: I haven't gotten this working yet. The file manager UI displays but it it unable to connection to http://localhost:8500/bzz:/ so no data shows up.**
-
+I haven't been able to get this working yet, am awaiting help from Swarm team -> https://github.com/ethereum/swarm-dapps/issues/1
 
 ## Resources
 
