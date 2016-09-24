@@ -1,8 +1,7 @@
 ## Source Code
 
 * [Wallet Contract v1(?)](https://github.com/ethereum/dapp-bin/blob/master/wallet/wallet.sol)
-* [Wallet Contract v2](https://github.com/ethereum/meteor-dapp-wallet/blob/74414d36c2453a468116d5884e28eaa6eb1723e5/Wallet.sol
-https://github.com/ethereum/dapp-bin/blob/master/wallet/wallet.sol)
+* [Wallet Contract v2](https://github.com/ethereum/meteor-dapp-wallet/blob/74414d36c2453a468116d5884e28eaa6eb1723e5/Wallet.sol)
 
 ## Wallet Contracts vs Accounts
 
