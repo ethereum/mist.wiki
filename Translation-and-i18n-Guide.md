@@ -36,6 +36,6 @@ To translate mist wallet to a new language, say `foo`, make sure you modify the 
 | Norwegian   | nb           | yes  | no                 |
 | Portuguese  | pt           | yes  | yes                |
 | Romanian    | ro           | no   | yes                |
-| Russian     | ru           | no   | yes                |
+| Russian     | ru           | yes  | yes                |
 | Spanish     | es           | yes  | yes                |
 | Ukrainian   | ua           | no   | yes                |
