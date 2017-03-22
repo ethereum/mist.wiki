@@ -15,6 +15,8 @@ To translate mist wallet to a new language, say `foo`, make sure you modify the 
 
 ## Currently supported languages:
 
+*Note: 'yes' is no guarantor for a complete translation*
+
 | language    | RFC4646 code | mist | meteor-dapp-wallet |
 |-------------|--------------|------|--------------------|
 | Albanian    | sq           | yes  | no                 |
