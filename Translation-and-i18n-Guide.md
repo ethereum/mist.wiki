@@ -20,15 +20,15 @@ To translate mist wallet to a new language, say `foo`, make sure you modify the 
 | language    | RFC4646 code | mist | meteor-dapp-wallet |
 |-------------|--------------|------|--------------------|
 | Albanian    | sq           | yes  | no                 |
-| Chinese     | zh           | yes  | no                 |
+| Chinese     | zh           | yes  | yes                |
 | Chinese (Taiwan) | zh-TW   | yes  | yes                |
 | Dutch       | nl           | yes  | no                 |
 | English     | en           | yes  | yes                |
-| Farsi	      | fa           | yes  | no                 |
+| Farsi	      | fa           | yes  | yes                |
 | French      | fr           | yes  | yes                |
 | German      | de           | yes  | yes                |
 | Italian     | it           | yes  | no                 |
-| Japanese    | ja           | yes  | no                 |
+| Japanese    | ja           | yes  | yes                |
 | Korean      | ko           | yes  | yes                |
 | Norwegian   | nb           | yes  | no                 |
 | Portuguese  | pt           | yes  | yes                |
