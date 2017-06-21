@@ -9,6 +9,7 @@
 - [Account can't be unlocked](#account-cant-be-unlocked)
 - [Unable to import pre-sale wallet](#unable-to-import-presale-wallet)
 - [I send ether to the wallet contract but it doesn't show up](#i-send-ether-to-the-wallet-contract-but-it-doesnt-show-up)
+- [Bind address already in use](#bind-address-already-in-use)
 
 ## Please read first!
 
@@ -109,3 +110,35 @@ Due to a bug importing a presale wallet can fail. It is possible to import the p
 If you send ether to a contract wallet, it consumes more than the minimum of 21 000 gas for a normal value transfer, as the contract will also fire logs when receiving the transaction. Make sure you send at least 50 000 gas along with your transaction. 
 
 The transaction will otherwise be reverted and the ether stay at its origin address.
+
+
+## Bind address already in use
+
+You probably have another instance of an ethereum node running. Firstly you may want to close it. If you don't know what is running, there are some options: 
+
+**Windows**
+
+1. Open Resources Monitor `Start > All Programs > Accessories > System Tools > Resource Monitor`
+2. head to Network tab, Listening ports section.
+3. Search for the program running at the 30303 port, and terminate it, possibly with help from the Task Manager.
+
+
+**Mac** 
+
+Open Terminal app and run:
+`lsof -i tcp:30303`
+
+Identify the PID (process ID) that's making the port 30303 busy and kill the process
+`kill <NUMBER FOUND IN PREVIOUS COMMAND>`
+
+**Linux**
+
+Open your preferred console and run
+`netstat -vanp tcp | grep 30303`
+
+Identify the PID related to the port number and kill the process:
+`kill <NUMBER FOUND IN PREVIOUS COMMAND>`
+
+
+
+
