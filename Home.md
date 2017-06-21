@@ -126,17 +126,21 @@ You probably have another instance of an ethereum node running. Firstly you may 
 **Mac** 
 
 Open Terminal app and run:
+
 `lsof -i tcp:30303`
 
-Identify the PID (process ID) that's making the port 30303 busy and kill the process
+Identify the PID (process ID) that's making the port 30303 busy and kill the process:
+
 `kill <NUMBER FOUND IN PREVIOUS COMMAND>`
 
 **Linux**
 
 Open your preferred console and run
+
 `netstat -vanp tcp | grep 30303`
 
 Identify the PID related to the port number and kill the process:
+
 `kill <NUMBER FOUND IN PREVIOUS COMMAND>`
 
 
