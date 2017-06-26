@@ -54,7 +54,6 @@ Stop Mist and any other ethereum client, if they are still running. You can star
 
 You can optionally increase the log level by adding `--verbosity 5`.
 
-# Known problems
 
 ## Ether is not shown in the wallet
 Mist and Ethereum Wallet displays downloaded data from the blockchain. If you run into this issue, first make sure you are synced with the network. You can also check your balance at a service like [EtherScan](https://etherscan.io).
