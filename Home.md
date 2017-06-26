@@ -107,7 +107,7 @@ Due to a bug importing a presale wallet can fail. It is possible to import the p
 
 ## I send ether to the wallet contract but it doesn't show up
 
-If you send ether to a contract wallet, it consumes more than the minimum of 21 000 gas for a normal value transfer, as the contract will also fire logs when receiving the transaction. Make sure you send at least 50 000 gas along with your transaction. 
+If you send ether to a wallet contract, it consumes more than the minimum of 21,000 gas for a normal value transfer, as the contract will also fire logs when receiving the transaction. Make sure you send at least 50,000 gas along with your transaction. 
 
 The transaction will otherwise be reverted and the ether stay at its origin address.
 
@@ -131,7 +131,7 @@ Open Terminal app and run:
 
 Identify the PID (process ID) that's making the port 30303 busy and kill the process:
 
-`kill <NUMBER FOUND IN PREVIOUS COMMAND>`
+`kill <NUMBER FOUND IN PREVIOUS COMMAND>`. eg: `kill 2121`
 
 **Linux**
 
