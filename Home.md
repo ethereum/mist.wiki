@@ -128,6 +128,8 @@ Open Terminal app and run:
 
 `lsof -i tcp:30303`
 
+`lsof -i udp:30303`
+
 Identify the PID (process ID) that's making the port 30303 busy and kill the process:
 
 `kill <NUMBER FOUND IN PREVIOUS COMMAND>`. eg: `kill 2121`
