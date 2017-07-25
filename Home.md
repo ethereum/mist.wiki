@@ -10,6 +10,8 @@
 - [Unable to import pre-sale wallet](#unable-to-import-presale-wallet)
 - [I send ether to the wallet contract but it doesn't show up](#i-send-ether-to-the-wallet-contract-but-it-doesnt-show-up)
 - [Bind address already in use](#bind-address-already-in-use)
+- [Using md5 checksums](#using-checksums)
+
 
 ## Please read first!
 
