@@ -146,4 +146,13 @@ Identify the PID related to the port number and kill the process:
 
 
 
+## Using checksums
+
+**Mac and Linux**
+
+```md5 Mist-macosx-0.9.0.dmg```
+
+**Windows Powershell**
+
+```md5sum.exe Mist-installer-0.9.0.exe```
 
