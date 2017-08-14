@@ -58,9 +58,11 @@ You can optionally increase the log level by adding `--verbosity 5`.
 
 
 ## Ether is not shown in the wallet
-Mist and Ethereum Wallet displays downloaded data from the blockchain. If you run into this issue, first make sure you are synced with the network. You can also check your balance at a service like [EtherScan](https://etherscan.io).
+Mist and Ethereum Wallet displays downloaded data from the blockchain. If your wallet is not displaying information that you believe it would, it might be out of sync, thus, looking to data into the past.
 
-Sync information are displayed differently in Mist and Ethereum Wallet, as shown below:
+**Make sure you are synced with the network.** As an instant relief, you can check your balance at an online service like [EtherScan](https://etherscan.io).
+
+Sync informations are displayed differently in Mist and Ethereum Wallet, as shown below:
 
 **Mist**
 
