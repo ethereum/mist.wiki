@@ -17,21 +17,21 @@
 
 Wallet or [Mist](https://github.com/ethereum/mist)? 
 
-Mist is a [electron](https://github.com/atom/electron) application, means its a desktop hybrid application with a web interface. This allows faster development and changes of the Mist interface and helps with the browser part of Mist. Therefore some problems can come from [electron](https://github.com/atom/electron) itself.
+Mist is an [electron](https://github.com/atom/electron) application, means it's a desktop hybrid application with a web interface. This allows faster development and changes of the Mist interface and helps with the browser part of Mist. Therefore some problems can come from [electron](https://github.com/atom/electron) itself.
 
-Ethereum Wallet is just a Mist implementation enabled to access a single dapp – the [wallet dapp](https://github.com/ethereum/meteor-dapp-wallet), this is due to missing features in Mist itself and so that we are able to release earlier. So the wallet is Mist, in wallet mode.
+Ethereum Wallet is just a Mist implementation enabled to access a single Dapp – the [wallet dapp](https://github.com/ethereum/meteor-dapp-wallet), this is due to missing features in Mist itself and so that we are able to release earlier. So the wallet is Mist, in wallet mode.
 
-Please note that Mist is still in beta and problems can be expected. This guide will help you troubleshooting some of the most common problems. Some steps require the use of the command line or the developer console that Mist offers. If you need assistance you can ask for help on https://gitter.im/ethereum/mist.
+Please note that Mist is still in beta and problems can be expected. This guide will help you troubleshoot some of the most common problems. Some steps require the use of the command line or the developer console that Mist offers. If you need assistance you can ask for help on https://gitter.im/ethereum/mist.
 
-First step is to make sure you have the latest version of Mist. Mist is under active development and new versions contain bugfixes. You can download the latest version here: https://github.com/ethereum/mist/releases.
+The first step is to make sure you have the latest version of Mist. Mist is under active development and new versions contain bugfixes. You can download the latest version here: https://github.com/ethereum/mist/releases.
 
-If its not a common problem you can look at log files to see if there are errors. It is important to known that the wallet consists of two applications. Mist, which runs the wallet and an ethereum node which connects to the network. Communication between the two is done over ipc. A quick scan can be done to determine if the problem is within the Wallet or within the node.
+If it's not a common problem you can look at log files to see if there are errors. It is important to know that the wallet consists of two applications. Mist, which runs the wallet and an ethereum node which connects to the network. Communication between the two is done over IPC. A quick scan can be done to determine if the problem is within the Wallet or within the node.
 
 The last part of the node log file can be viewed from Mist through the top menu bar -> develop -> Show log file. If it contains an error try to search for it on https://github.com/ethereum/mist/issues?utf8=%E2%9C%93&q=is%3Aissue to see if its already been report and if someone offered a solution.
 
-If there are no errors the next step is to see if there are problems within Mist. Open the console via the top menu -> develop -> Toggle developer tools -> Wallet UI and look for errors (ignore the "Failed to load resource: net::ERR_FILE_NOT_FOUND" error) and look on the github issue list for simular problems.
+If there are no errors the next step is to see if there are problems within Mist. Open the console via the top menu -> develop -> Toggle developer tools -> Wallet UI and look for errors (ignore the "Failed to load resource: net::ERR_FILE_NOT_FOUND" error) and look on the GitHub issue list for simular problems.
 
-If there are none type `web3.eth.blockNumber` on the console and see if you get the latest block number. If you cannot find the problem create an issue on github and describe as good as possible what you have done and which error you got, preferable with a screenshot and log files included.
+If there are none type `web3.eth.blockNumber` on the console and see if you get the latest block number. If you cannot find the problem create an issue on GitHub and describe as good as possible what you have done and which error you got, preferable with a screenshot and log files included.
 
 ## Start the node manually
 
@@ -83,7 +83,7 @@ There are several reasons why the Mist is not able to connect to the network.
 - A firewall is preventing access, check the logs of your firewall.
 - A Router doesn't allow NAT or the necessary UDP port 30303, or block other connections made by the ethereum node.
 
-In some cases users have had succes by [starting geth manually](#start-the-node-manually) and add the `--nat=none` flag. 
+In some cases, users have had success by [starting Geth manually](#start-the-node-manually) and add the `--nat=none` flag. 
 
 ## Mist is synchronized but is stuck during the last part
 
@@ -100,7 +100,7 @@ There are multiple causes:
 ## Account can't be unlocked
 
 Please have a look at [these recommendations](https://github.com/ethereum/mist/issues/669).
-In some cases Mist looses the connection the underlying node and therefore can't unlock the account. To make sure your password is correct, you can [start geth manually](#start-the-node-manually) using `geth --unlock "0x123456543234565432345.."` and type the password, should it unlock successfully, then you know its Mist which lost the connection while unlocking.
+In some cases, Mist looses the connection the underlying node and therefore can't unlock the account. To make sure your password is correct, you can [start geth manually](#start-the-node-manually) using `geth --unlock "0x123456543234565432345.."` and type the password, should it unlock successfully, then you know its Mist which lost the connection while unlocking.
 
 ## Unable to import presale wallet
 
