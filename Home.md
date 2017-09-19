@@ -21,8 +21,7 @@ Mist is an [electron](https://github.com/atom/electron) application, means it's 
 
 Ethereum Wallet is just a Mist implementation enabled to access a single Dapp – the [wallet dapp](https://github.com/ethereum/meteor-dapp-wallet), this is due to missing features in Mist itself and so that we are able to release earlier. So the wallet is Mist, in wallet mode. 
 
-So the wallet is Mist, in wallet mode. This has to be the most idiotic sentence in the history of sentences. What is the purpose of the Wallet / Mist? Do I need a Wallet or Mist? Or Both? WTF?
-
+**So the wallet is Mist, in wallet mode. This has to be the most idiotic sentence in the history of sentences. What is the purpose of the Wallet / Mist? Do I need a Wallet or Mist? Or Both? WTF? Can you stop being so cryptic about it and just explain it straight forward?** 
 
 Please note that Mist is still in beta and problems can be expected. This guide will help you troubleshoot some of the most common problems. Some steps require the use of the command line or the developer console that Mist offers. If you need assistance you can ask for help on https://gitter.im/ethereum/mist.
 
