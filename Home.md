@@ -4,6 +4,7 @@
 - [Ether is not shown in the wallet](#ether-is-not-shown-in-the-wallet)
 - ["Your computers time is out of sync!" error](#your-computers-time-it-out-of-sync-error)
 - [Unable to find peers](#unable-to-find-peers)
+- [Stuck in splash window](stuck-in-splash-window)
 - [Mist is synchronized but is stuck during the last part](#mist-is-synchronized-but-is-stuck-during-the-last-part)
 - [My transaction is not confirmed](#my-transaction-is-not-confirmed)
 - [Account can't be unlocked](#account-cant-be-unlocked)
@@ -88,6 +89,10 @@ There are several reasons why the Mist is not able to connect to the network.
 - A Router doesn't allow NAT or the necessary UDP port 30303, or block other connections made by the ethereum node.
 
 In some cases, users have had success by [starting Geth manually](#start-the-node-manually) and add the `--nat=none` flag. 
+
+## Stuck in splash window
+
+There was [a report](https://github.com/ethereum/mist/issues/3097#issuecomment-333005135) of a conflict with Plex media server.
 
 ## Mist is synchronized but is stuck during the last part
 
