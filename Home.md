@@ -4,7 +4,7 @@
 - [Ether is not shown in the wallet](#ether-is-not-shown-in-the-wallet)
 - ["Your computers time is out of sync!" error](#your-computers-time-it-out-of-sync-error)
 - [Unable to find peers](#unable-to-find-peers)
-- [Stuck in splash window](stuck-in-splash-window)
+- [Stuck in splash window](#stuck-in-splash-window)
 - [Mist is synchronized but is stuck during the last part](#mist-is-synchronized-but-is-stuck-during-the-last-part)
 - [My transaction is not confirmed](#my-transaction-is-not-confirmed)
 - [Account can't be unlocked](#account-cant-be-unlocked)
