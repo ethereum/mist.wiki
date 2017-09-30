@@ -104,12 +104,12 @@ There are multiple causes:
 - You lowered the transaction fee. Miners have the option to ignore transaction with a too low fee. It can take a long time before your transaction is included in the block chain. Currently Mist doesn't provide a solution to resend the transaction with a higher transaction fee.
 - Mist is not fully synchronized with the network. Make sure you have peers (see the top bar) and the block number in Mist matches the one that is shown on http://etherscan.io. Also check if the block number increases over time. If not, the node is not able to connect to the network. See the section ["Unable to find peers"](#unable-to-find-peers).
 - If you have peers and your block number matches or differs only a couple of blocks to the one reported on http://etherscan.io click on the unconfirmed transaction. A popup will open which shows the transaction details and the transaction hash. The transaction hash is actually a link to etherscan. Click on this link. If etherscan shows the transaction details this means the transaction is processed and part of the blockchain, just wait before the wallet receives the block it is included. Otherwise the transaction has not been processed (yet). It is a bit harder to determine where your transaction actually is. It might have never been send onto the network.
-- In some cases Mist can loose the connection the underlying node and therefore won't show the transaction s confirmed, please restart Mist and see if it fixes it.
+- In some cases Mist can lose the connection the underlying node and therefore won't show the transaction s confirmed, please restart Mist and see if it fixes it.
 
 ## Account can't be unlocked
 
 Please have a look at [these recommendations](https://github.com/ethereum/mist/issues/669).
-In some cases, Mist looses the connection the underlying node and therefore can't unlock the account. To make sure your password is correct, you can [start geth manually](#start-the-node-manually) using `geth --unlock "0x123456543234565432345.."` and type the password, should it unlock successfully, then you know its Mist which lost the connection while unlocking.
+In some cases, Mist loses the connection the underlying node and therefore can't unlock the account. To make sure your password is correct, you can [start geth manually](#start-the-node-manually) using `geth --unlock "0x123456543234565432345.."` and type the password, should it unlock successfully, then you know its Mist which lost the connection while unlocking.
 
 ## Unable to import presale wallet
 
