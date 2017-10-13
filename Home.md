@@ -12,6 +12,7 @@
 - [I send ether to the wallet contract but it doesn't show up](#i-send-ether-to-the-wallet-contract-but-it-doesnt-show-up)
 - [Bind address already in use](#bind-address-already-in-use)
 - [Verifying SHA-256 checksums](#verifying-sha-256-checksums)
+- [Connecting Mist to a local test network from the command line](#connecting-mist-to-local-test-network-from-the-command-line)
 
 
 ## Please read first!
@@ -168,3 +169,20 @@ Identify the PID related to the port number and kill the process:
 **Linux**
 
 ```sha256sum Mist-linux-0.9.0.deb```
+
+
+
+## Connecting Mist to a local test network from the command line
+
+assuming you've started geth with the --dev flag to start a local testNet like so
+`geth --dev`
+
+take note of the ipc location at the end of the initialization of geth
+
+`IPC endpoint opened: /var/folders/y1/jynwfrwj411bxck8whqgcbr00000gq/T/ethereum_dev_mode/geth.ipc`
+
+then start Mist with
+
+**Mac OsX**
+
+`open -a /Applications/Mist.app --rpc /var/folders/y1/jynwfrwj411bxck8whqgcbr00000gq/T/ethereum_dev_mode/geth.ipc`
