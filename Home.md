@@ -11,7 +11,7 @@
 - [Unable to import pre-sale wallet](#unable-to-import-presale-wallet)
 - [I send ether to the wallet contract but it doesn't show up](#i-send-ether-to-the-wallet-contract-but-it-doesnt-show-up)
 - [Bind address already in use](#bind-address-already-in-use)
-- [Using md5 checksums](#using-checksums)
+- [Verifying SHA-256 checksums](#verifying-sha-256-checksums)
 
 
 ## Please read first!
@@ -155,16 +155,16 @@ Identify the PID related to the port number and kill the process:
 
 
 
-## Using checksums
+## Verifying SHA-256 Checksums
 
-**Windows Powershell**
+**Windows**
 
-```md5sum.exe Mist-installer-0.9.0.exe```
+```certUtil -hashfile Mist-installer-0.9.0.exe SHA256```
 
 **Mac**
 
-```md5 Mist-macosx-0.9.0.dmg```
+```shasum -a 256 Mist-macosx-0.9.0.dmg```
 
 **Linux**
 
-```md5sum Mist-linux-0.9.0.deb```
+```sha256sum Mist-linux-0.9.0.deb```
