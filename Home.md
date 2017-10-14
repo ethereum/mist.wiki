@@ -185,4 +185,4 @@ then start Mist with
 
 **Mac OsX**
 
-`open -a /Applications/Mist.app --rpc /var/folders/y1/jynwfrwj411bxck8whqgcbr00000gq/T/ethereum_dev_mode/geth.ipc`
+`open -a /Applications/Mist.app --args --rpc /var/folders/y1/jynwfrwj411bxck8whqgcbr00000gq/T/ethereum_dev_mode/geth.ipc`
