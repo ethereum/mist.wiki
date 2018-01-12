@@ -49,12 +49,12 @@ Stop Mist and any other ethereum client, if they are still running. You can star
 **Linux**
 - Open your terminal of choice
 - Go to `.config/Mist/binaries/geth`
-- Run `./geth --fast --cache 1024`
+- Run `./geth syncmode "fast" --cache 1024`
 
 **Mac**
 - Open Terminal.app
 - Run `cd ~/Library/Application\ Support/Mist/binaries/geth`
-- Run `./geth --fast --cache 1024`
+- Run `./geth syncmode "fast" --cache 1024`
 
 You can optionally increase the log level by adding `--verbosity 5`.
 
