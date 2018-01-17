@@ -32,9 +32,12 @@ THEY ASSSSSUUUUUUUUUMMMMMMEEE you know "code" like back when I was using Gotran,
 
  B.downloaded
 
- C.running in a command window.....whether it mines at this point is irrelevant.  it'll say something like CANNOT FIND
-                                                                                                              WORK
-    If it doesn't load, IT'S NOT THE RIGHT ONE!!!!  If it can't find work, close it!
+ C.running in a command window.....whether it mines at this point is irrelevant.
+     It'll say something like CANNOT FIND WORK
+
+    If it doesn't load, IT'S NOT THE RIGHT ONE!!!! 
+
+ If it can't find work, close it!
 
 7a.  Geth is running and will take HOURS AND HOURS TO LOAD
 
