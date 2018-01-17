@@ -6,7 +6,9 @@ I bought a brand new Dell with the "right" parameters with credit card points I 
 
 So the "right" parameters include the processing speed needed, the Windows 10, etc, and the fact that this machine is used for nothing but mining......kind of like a "rig"
 SO..........If you are ready..........here goes:
+
 What I've learned:
+
 1. No question is a stupid question, it's just that it's probably been already answered...somewhere...out there^^^
 
 2.  I probably CAN'T answer your question so type it into google and search
@@ -25,8 +27,11 @@ THEY ASSSSSUUUUUUUUUMMMMMMEEE you know "code" like back when I was using Gotran,
 
 7. Load and run "geth"  At this point if you are lost.........LOOK IT UP!
 
-8. Find a miner program that works for you......ethminer, claymore, whatever.....I couldn't get claymore to work  
-                properly to save my life.  I'm using ethminer.  When I say "works for you" I mean:
+8. Find a miner program that works for you......ethminer, claymore, whatever.....
+
+       I couldn't get claymore to work properly to save my life. 
+
+     I'm using ethminer.  When I say "works for you" I mean:
 
  A.found
 
