@@ -58,3 +58,5 @@ THEY ASSSSSUUUUUUUUUMMMMMMEEE you know "code" like back when I was using Gotran,
       That's it! End of!  You'll know you're there when your miner window reads in part:
 
                               Mining on PoWhash #xxxxxx
+
+AND THEN THERE'S THAT WHOLE "WALLET" THING, which, IF YOU'VE GOTTEN THIS FAR, IS A MOOT POINT
