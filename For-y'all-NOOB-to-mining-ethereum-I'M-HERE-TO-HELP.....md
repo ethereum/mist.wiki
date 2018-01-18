@@ -33,11 +33,11 @@ THEY ASSSSSUUUUUUUUUMMMMMMEEE you know "code" like back when I was using Gotran,
 
      I'm using ethminer.  When I say "works for you" I mean:
 
- A.found
+ A.  found
 
- B.downloaded
+ B.  downloaded
 
- C.running in a command window.....whether it mines at this point is irrelevant.
+ C.  running in a command window.....whether it mines at this point is irrelevant.
      It'll say something like CANNOT FIND WORK
 
     If it doesn't load, IT'S NOT THE RIGHT ONE!!!! 
@@ -50,9 +50,11 @@ THEY ASSSSSUUUUUUUUUMMMMMMEEE you know "code" like back when I was using Gotran,
                                                                                                              BLOCK"
 
 7c.  When you get within a million blocks or so (just less, maybe), geth will tell you it has synced.  If you aren't
-      around for the BIG MOMENT,    and why would you be, you can periodically try to run your miner.  If the   
-      blockchain is synced it'll run, if not.....  WAIT, and try a little later
+      around for the BIG MOMENT,    and why would you be, you can periodically try to run your miner.
+      If the blockchain is synced it'll run, if not..... 
 
-That's it! End of!  You'll know you're there when your miner window reads in part:
+       WAIT, and try a little later
+
+      That's it! End of!  You'll know you're there when your miner window reads in part:
 
                               Mining on PoWhash #xxxxxx
