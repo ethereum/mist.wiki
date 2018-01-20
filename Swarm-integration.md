@@ -1,3 +1,5 @@
+**2018-01-20 NOTE: This page is outdated and will be removed soon.**
+
 ## Running an isolated Swarm node for testing
 
 ### Installation and setup
