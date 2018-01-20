@@ -1,1 +1,0 @@
-Hi, I was actually trying to add Two-Factor Authentification to my Wallet, as per recommendation. Howerver, it seems the server is "busy", so I was not able to do so. Any thoughts ?
