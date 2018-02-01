@@ -84,7 +84,7 @@ If the time of your computers is deviated the wallet isn't able to connect with 
 ## Unable to find peers
 There are several reasons why the Mist is not able to connect to the network.
 - Time synchronization problems, please update to the latest version of the wallet.
-- A firewall is preventing access, check the logs of your firewall.
+- A firewall is preventing access, check the logs of your firewall. [Instructions](https://github.com/ethereum/mist/issues/1761#issuecomment-341273475)
 - A Router doesn't allow NAT or the necessary UDP port 30303, or block other connections made by the ethereum node.
 
 In some cases, users have had success by [starting Geth manually](#start-the-node-manually) and add the `--nat=none` flag. 
