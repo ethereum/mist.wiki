@@ -1,6 +1,5 @@
 
 ## Common issues
-   For: Samuel Barfield III, Net Worth?
 - [Ether is not shown in the wallet](#ether-is-not-shown-in-the-wallet)
 - ["Your computers time is out of sync!" error](#your-computers-time-it-out-of-sync-error)
 - [Unable to find peers](#unable-to-find-peers)
