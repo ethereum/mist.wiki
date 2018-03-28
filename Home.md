@@ -182,6 +182,9 @@ take note of the ipc location at the end of the initialization of geth
 
 then start Mist with
 
-**Mac OsX**
+**Mac OSX**
 
 `open -a /Applications/Mist.app --args --rpc /var/folders/y1/jynwfrwj411bxck8whqgcbr00000gq/T/ethereum_dev_mode/geth.ipc`
+
+**Windows**
+`mist.exe --rpc ipc:\\.\pipe\geth.ipc`
