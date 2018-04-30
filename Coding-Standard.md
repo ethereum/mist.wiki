@@ -2,7 +2,7 @@ These guidelines apply to the Mist and Wallet Dapp codebases.
 
 **General**
 
-* Use 4-space indentation within all source code files. Use spaces instead of tabs.
+* Use 2-space indentation within all source code files. Use spaces instead of tabs.
 * Please document all methods and classes in the JSDoc format. At minimum each method must use the `@method`, `@param` and `@return` decorators.
 
 **IPC**
