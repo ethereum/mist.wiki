@@ -6,7 +6,8 @@ This is a manual checklist for testing Mist and Ethereum Wallet beyond what our 
   - check pw form validations and creation state
 - send a tx to new account
   - check gas calculation, live tx updates and link to etherscan
-- add and send an erc20 token
+- deploy an erc20 token contract and send some tokens
+  - [link to code]
 - 'send all' from new account back
   - check that value is correctly calculated
 - create a wallet contract
