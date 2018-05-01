@@ -22,8 +22,8 @@ This is a manual checklist for testing Mist and Ethereum Wallet beyond what our 
 ### Contracts
 
 - deploy an erc20 token contract
-  - [link to code]
-- send some tokens
+  - code: [https://ethereum.org/token](https://ethereum.org/token)
+- send erc20 token
 
 ### Networks
 
