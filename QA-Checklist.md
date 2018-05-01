@@ -28,8 +28,9 @@ This is a manual checklist for testing Mist and Ethereum Wallet beyond what our 
 ### Networks
 
 - switch networks
-- switch sync modes
   - check accounts updated correctly
+- switch sync modes
+
 
 ### Misc
 
