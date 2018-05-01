@@ -16,4 +16,5 @@ This is a manual checklist for testing Mist and Ethereum Wallet beyond what our 
   - check accounts updated correctly
 - delete a wallet
   - check accounts updated correctly
-- (deploy and) execute a contract function from the wallet
+- deploy a contract
+- execute a contract function
