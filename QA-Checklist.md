@@ -13,7 +13,7 @@ This is a manual checklist for testing Mist and Ethereum Wallet beyond what our 
 
 - send a tx to new account
   - check gas calculation, live tx updates and link to etherscan
-- 'send all' from new account back
+- 'send all' from an account
   - check that value is correctly calculated
 - create a wallet contract
   - check live updates
