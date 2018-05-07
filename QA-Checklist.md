@@ -4,7 +4,7 @@ This is a manual checklist for testing Mist and Ethereum Wallet beyond what our 
 
 ### Nodes
 
-- Each of the following tests should be performed on both the remote and local nodes. Consider using the `No sync` sync mode for testing on the remote node. `(Menu: Develop -> Sync mode -> No sync, CLI: --syncmode nosync)`
+- Each of the following tests should be performed on both the remote and local nodes. Consider using the `No sync` sync mode for testing on the remote node. `(Menu: Develop > Sync mode > No sync, CLI: --syncmode nosync)`
 
 ### Accounts
 
