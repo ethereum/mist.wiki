@@ -4,7 +4,7 @@ This is a manual checklist for testing Mist and Ethereum Wallet beyond what our 
 
 ### Nodes
 
-- Each of the following tests should be performed on both the remote and local node. Consider using the `no-sync` option for testing on the remote node.
+- Each of the following tests should be performed on both the remote and local nodes. Consider using the `no-sync` option for testing on the remote node.
 
 ### Accounts
 
