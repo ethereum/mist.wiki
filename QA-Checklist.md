@@ -34,6 +34,10 @@ This is a manual checklist for testing Mist and Ethereum Wallet beyond what our 
 - switch networks
   - check accounts updated correctly
 - switch sync modes
+- start an instance of geth prior to running Mist/EW
+  - verify correct network for both local and remote nodes
+  - check that local node stats are properly displayed in NodeInfo component
+
 
 
 ### Misc
