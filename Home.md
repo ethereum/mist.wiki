@@ -61,7 +61,7 @@ You can optionally increase the log level by adding `--verbosity 5`.
 ## Ether is not shown in the wallet
 Mist and Ethereum Wallet displays downloaded data from the blockchain. If your wallet is not displaying information that you believe it would, it might be out of sync, thus, looking to data into the past.
 
-**Make sure you are synced with the network.** As an instant relief, you can check your balance at an online service like [EtherScan](https://etherscan.io).
+**Make sure you are synced with the network.** As an instant relief, you can check your balance at an online service like [Etherscan](https://etherscan.io).
 
 ## "Your computers time is out of sync!" error
 If the time of your computers is deviated the wallet isn't able to connect with the network. The wallet is able to detect if time synchronisation is turned off. Please enable time synchronisation:
