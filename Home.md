@@ -63,17 +63,6 @@ Mist and Ethereum Wallet displays downloaded data from the blockchain. If your w
 
 **Make sure you are synced with the network.** As an instant relief, you can check your balance at an online service like [EtherScan](https://etherscan.io).
 
-Sync informations are displayed differently in Mist and Ethereum Wallet, as shown below:
-
-**Mist**
-
-![Mist sync](https://user-images.githubusercontent.com/47108/26845307-77d738aa-4acc-11e7-86a7-e7af4a8e3fe3.png)
-
-**Ethereum Wallet**
-
-![Ethereum wallet sync](https://user-images.githubusercontent.com/47108/26846108-22f4fd2e-4acf-11e7-876d-8fa5e5c2d875.png)
-
-
 ## "Your computers time is out of sync!" error
 If the time of your computers is deviated the wallet isn't able to connect with the network. The wallet is able to detect if time synchronisation is turned off. Please enable time synchronisation:
 - Windows: http://windows.microsoft.com/en-gb/windows/set-clock#1TC=windows-7
