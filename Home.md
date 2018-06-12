@@ -153,8 +153,6 @@ Identify the PID related to the port number and kill the process:
 
 `kill <NUMBER FOUND IN PREVIOUS COMMAND>`
 
-
-
 ## Verifying SHA-256 Checksums
 
 **Windows**
@@ -169,22 +167,21 @@ Identify the PID related to the port number and kill the process:
 
 ```sha256sum Mist-linux-0.9.0.deb```
 
-
-
 ## Connecting Mist to a local test network from the command line
 
-assuming you've started geth with the --dev flag to start a local testNet like so
-`geth --dev`
+Assuming you've started geth with the `--dev` flag to start a local testnet like so: `geth --dev`
 
-take note of the ipc location at the end of the initialization of geth
+Take note of the IPC location at the end of the initialization of geth:
 
 `IPC endpoint opened: /var/folders/y1/jynwfrwj411bxck8whqgcbr00000gq/T/ethereum_dev_mode/geth.ipc`
 
-then start Mist with
+Then start Mist with:
 
-**Mac OSX**
+**macOS**
 
 `open -a /Applications/Mist.app --args --rpc /var/folders/y1/jynwfrwj411bxck8whqgcbr00000gq/T/ethereum_dev_mode/geth.ipc`
 
 **Windows**
 `mist.exe --rpc ipc:\\.\pipe\geth.ipc`
+
+For more detailed instructions, see: [Set up an Ethereum development network in two minutes](https://gist.github.com/evertonfraga/9d65a9f3ea399ac138b3e40641accf23)
