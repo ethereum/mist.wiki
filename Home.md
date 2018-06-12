@@ -169,9 +169,9 @@ Identify the PID related to the port number and kill the process:
 
 ## Connecting Mist to a local test development network from the command line
 
-Assuming you've started geth with the `--dev` flag to start a local testnet like so: `geth --dev`
+Assuming you've started geth with the --dev flag: `geth --dev`
 
-Take note of the IPC location at the end of the initialization of geth:
+Take note of the IPC path at the end of the initialization of geth:
 
 `IPC endpoint opened: /var/folders/y1/jynwfrwj411bxck8whqgcbr00000gq/T/ethereum_dev_mode/geth.ipc`
 
