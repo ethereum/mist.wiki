@@ -11,7 +11,7 @@
 - [I send ether to the wallet contract but it doesn't show up](#i-send-ether-to-the-wallet-contract-but-it-doesnt-show-up)
 - [Bind address already in use](#bind-address-already-in-use)
 - [Verifying SHA-256 checksums](#verifying-sha-256-checksums)
-- [Connecting Mist to a local test network from the command line](#connecting-mist-to-local-test-network-from-the-command-line)
+- [Connecting Mist to a local test development network from the command line](#connecting-mist-to-a-local-test-development-network-from-the-command-line)
 
 
 ## Please read first!
@@ -167,7 +167,7 @@ Identify the PID related to the port number and kill the process:
 
 ```sha256sum Mist-linux-0.9.0.deb```
 
-## Connecting Mist to a local test network from the command line
+## Connecting Mist to a local test development network from the command line
 
 Assuming you've started geth with the `--dev` flag to start a local testnet like so: `geth --dev`
 
