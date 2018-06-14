@@ -10,6 +10,7 @@ This is a manual checklist for testing Mist and Ethereum Wallet beyond what our 
 
 - create an account
   - check pw form validations and creation state
+  - verify 'connect' popup doesn't appear when creating from the wallet
 - delete a wallet
   - check accounts updated correctly
 
