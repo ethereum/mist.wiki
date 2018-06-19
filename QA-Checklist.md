@@ -20,14 +20,16 @@ This is a manual checklist for testing Mist and Ethereum Wallet beyond what our 
   - check gas calculation, live tx updates and link to etherscan
 - 'send all' from an account
   - check that value is correctly calculated
-- create a wallet contract
+- create a single owner wallet contract
   - check live updates
-- send to and from a wallet contract
+  - send to and from a wallet contract
+- create a multisig wallet contract
+  - test successful deployment
 
 ### Contracts
 
-- deploy an erc20 token contract ([code](https://raw.githubusercontent.com/ethereum/ethereum-org/master/solidity/token-erc20.sol))
-- send a erc20 token
+- deploy an ERC20 token contract ([code](https://raw.githubusercontent.com/ethereum/ethereum-org/master/solidity/token-erc20.sol))
+- send some ERC20 tokens
 - deploy a contract and execute a function ([code](https://raw.githubusercontent.com/ethereum/ethereum-org/master/solidity/dao-congress.sol))
 
 ### Networks
