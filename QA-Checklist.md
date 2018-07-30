@@ -31,6 +31,7 @@ This is a manual checklist for testing Mist and Ethereum Wallet beyond what our 
 - deploy an ERC20 token contract ([code](https://raw.githubusercontent.com/ethereum/ethereum-org/master/solidity/token-erc20.sol))
 - send some ERC20 tokens
 - deploy a contract and execute a function ([code](https://raw.githubusercontent.com/ethereum/ethereum-org/master/solidity/dao-congress.sol))
+- import an existing wallet contract
 
 ### Networks
 
